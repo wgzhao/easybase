@@ -22,6 +22,12 @@ EasyBase
 forked from `HappyBase <https://github.com/wbolster/happybase>`__.
 
 
+> [!WARNING]
+> **This project is no longer actively maintained and has been archived.**
+>
+> No further updates, bug fixes, or support will be provided. Feel free to fork the repository if you wish to continue development.
+
+
 Feature highlight
 =================
 
